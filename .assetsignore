@@ -1,0 +1,10 @@
+# Files in the repo that should not be served on the live site
+.git
+.github
+.assetsignore
+.nojekyll
+wrangler.jsonc
+README.md
+docs
+.wrangler
+.gitignore

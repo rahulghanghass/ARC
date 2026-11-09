@@ -1,0 +1,13 @@
+// Cloudflare config: serves this folder as a static site.
+// Used by Cloudflare Workers builds. Cloudflare Pages ignores this file
+// (in Pages, leave the build command empty and set the output directory to "/").
+// "name" must match the Worker name in your Cloudflare dashboard.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "arc",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Anshu Road Carriers",
+  "short_name": "Anshu",
+  "description": "Road transport and logistics from Hyderabad. On Time. Every Load.",
+  "icons": [
+    { "src": "/brand/favicon/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/favicon/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#0B1F3A",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "start_url": "/"
+}
