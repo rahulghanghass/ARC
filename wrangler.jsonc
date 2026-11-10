@@ -10,8 +10,13 @@
     "directory": ".",
     "not_found_handling": "404-page"
   },
-  // Matches the Worker's observability setting in the Cloudflare dashboard.
+  // Matches the Worker's observability (logs) settings in the Cloudflare dashboard,
+  // so deploys don't overwrite them. Copied from the dashboard's sync notice.
   "observability": {
-    "enabled": false
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "persist": true
+    }
   }
 }
