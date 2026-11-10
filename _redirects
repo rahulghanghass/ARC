@@ -1,0 +1,4 @@
+# Cloudflare redirect rules: from  to  status
+# GoDaddy's old parking page sent visitors to /lander; send them home instead.
+/lander   /   301
+/lander/  /   301
