@@ -10,6 +10,13 @@
     "directory": ".",
     "not_found_handling": "404-page"
   },
+  // Attach the domain to this Worker. Cloudflare creates the DNS records and the
+  // SSL certificate itself. Any old A/AAAA/CNAME records for these names must be
+  // deleted from the DNS page first, or the deploy fails.
+  "routes": [
+    { "pattern": "anshuroadcarriers.in", "custom_domain": true },
+    { "pattern": "www.anshuroadcarriers.in", "custom_domain": true }
+  ],
   // Matches the Worker's observability (logs) settings in the Cloudflare dashboard,
   // so deploys don't overwrite them. Copied from the dashboard's sync notice.
   "observability": {
