@@ -9,5 +9,9 @@
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
+  },
+  // Matches the Worker's observability setting in the Cloudflare dashboard.
+  "observability": {
+    "enabled": false
   }
 }
