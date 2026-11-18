@@ -46,10 +46,12 @@ The site also has two sections that are switched off. Both are HTML comments, re
 
 ## Preview locally
 
+Internal links use Cloudflare's clean URLs (`/fleet`, not `/fleet.html`), so preview with Wrangler:
+
 ```bash
 cd ARC
-python -m http.server 8000
-# open http://localhost:8000
+npx wrangler dev
+# open http://localhost:8787
 ```
 
 ## Deploy on Cloudflare
