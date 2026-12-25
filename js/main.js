@@ -96,8 +96,12 @@
       if (summary) summary.hidden = true;
 
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(buildMessage(form));
-      var win = window.open(url, '_blank', 'noopener');
-      if (!win) window.location.href = url;
+      // 'noopener' as a window feature makes window.open return null even when the tab opens,
+      // which sent this page to WhatsApp as well. Cut the opener by hand instead.
+      var win = window.open(url, '_blank');
+      if (win) win.opener = null;
+      else window.location.href = url; // popup blocked
+
 
       if (success) {
         success.hidden = false;
