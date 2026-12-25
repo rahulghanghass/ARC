@@ -335,10 +335,13 @@ h3 { font-size: 1.125rem; line-height: 1.35; }
 /* ---------- Inner page hero ---------- */
 .page-hero {
   background: var(--navy); color: var(--on-dark);
-  padding-block: 40px 48px;
+  padding-block: 24px 32px;
 }
-@media (min-width: 960px) { .page-hero { padding-block: 64px 72px; } }
-.page-hero h1 { color: #fff; font-size: clamp(2.75rem, 4vw + 1.5rem, 4rem); margin-bottom: 16px; }
+@media (min-width: 960px) { .page-hero { padding-block: 32px 40px; } }
+/* the section under a page title starts close to it, so the page's content shows on the first screen */
+.page-hero + .section { padding-top: 32px; }
+@media (min-width: 960px) { .page-hero + .section { padding-top: 48px; } }
+.page-hero h1 { color: #fff; font-size: clamp(2.5rem, 3vw + 1.5rem, 3.5rem); margin-bottom: 12px; }
 .page-hero p { color: var(--on-dark-2); font-size: 1.125rem; max-width: 60ch; margin: 0; }
 .breadcrumb { list-style: none; padding: 0; display: flex; gap: 8px; font-size: 0.875rem; color: var(--on-dark-2); margin: 0 0 16px; }
 .breadcrumb li + li::before { content: "/"; margin-right: 8px; opacity: 0.6; }
