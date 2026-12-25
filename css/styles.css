@@ -337,10 +337,17 @@ h3 { font-size: 1.125rem; line-height: 1.35; }
   background: var(--navy); color: var(--on-dark);
   padding-block: 24px 32px;
 }
-@media (min-width: 960px) { .page-hero { padding-block: 32px 40px; } }
+@media (min-width: 960px) {
+  .page-hero { padding-block: 28px 36px; }
+  /* title on the left, intro beside it on the right: a short band, no empty half */
+  .page-hero .container { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 64px; align-items: end; }
+  .page-hero .breadcrumb { grid-column: 1 / -1; }
+  .page-hero h1 { margin-bottom: 0; }
+  .page-hero p { justify-self: end; max-width: 52ch; padding-bottom: 4px; text-wrap: pretty; }
+}
 /* the section under a page title starts close to it, so the page's content shows on the first screen */
 .page-hero + .section { padding-top: 32px; }
-@media (min-width: 960px) { .page-hero + .section { padding-top: 48px; } }
+@media (min-width: 960px) { .page-hero + .section { padding-top: 40px; } }
 .page-hero h1 { color: #fff; font-size: clamp(2.5rem, 3vw + 1.5rem, 3.5rem); margin-bottom: 12px; }
 .page-hero p { color: var(--on-dark-2); font-size: 1.125rem; max-width: 60ch; margin: 0; }
 .breadcrumb { list-style: none; padding: 0; display: flex; gap: 8px; font-size: 0.875rem; color: var(--on-dark-2); margin: 0 0 16px; }
