@@ -507,7 +507,7 @@ input, select, textarea {
   background: var(--bg); border: 1px solid rgba(11, 31, 58, 0.36); border-radius: var(--r);
   transition: border-color var(--fast) var(--ease), box-shadow var(--fast) var(--ease);
 }
-input::placeholder, textarea::placeholder { color: #7A8496; }
+input::placeholder, textarea::placeholder { color: var(--muted); }
 textarea { min-height: 112px; resize: vertical; }
 select {
   appearance: none; -webkit-appearance: none; padding-right: 44px;
